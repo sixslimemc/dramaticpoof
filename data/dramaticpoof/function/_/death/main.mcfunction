@@ -29,9 +29,9 @@ data modify storage delay:in delay.uuids set from storage dramaticpoof:_ v.death
 data modify storage delay:in delay.ticks set from storage dramaticpoof:_ config.poof.experience_orbs.float_duration
 function delay:uuids/delay
 
-particle minecraft:poof ~ ~1 ~ 0.2 0.5 0.2 0.1 15
-particle minecraft:poof ~ ~1 ~ 0.2 0.5 0.2 0.2 10
-particle minecraft:poof ~ ~1 ~ 0.2 0.5 0.2 0.4 7
+particle minecraft:poof ~ ~1 ~ 0.2 0.5 0.2 0.1 20
+particle minecraft:poof ~ ~1 ~ 0.1 0.1 0.1 0.2 10
+particle minecraft:poof ~ ~1 ~ 0.1 0.1 0.1 0.3 10
 
 tp @s ~ -999999 ~
 

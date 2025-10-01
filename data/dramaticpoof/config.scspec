@@ -2,30 +2,27 @@
     poof: {
         items: PoofConfig
         = {
-            player_motion_influence: 0.2
             force: {
                 min: 0f
-                max: 0.25
+                max: 0.3
             }
-            float_duration: 40
+            float_duration: 1
         }
         experience_orbs: PoofConfig << {
             clump_factor: float
         }
         = {
-            player_motion_influence: 0.2
             force: {
-                min: 0.1f
-                max: 0.3
+                min: 0
+                max: 0.2
             }
-            float_duration: 40
+            float_duration: 5
             clump_factor: 0.5f
         }
     }
 }
 
 PoofConfig := {
-    player_motion_influence: float
     force: {
         min: float
         max: float
