@@ -1,0 +1,8 @@
+# # dramaticpoof : deathdef <*> death
+# % AS AT [player]
+# --------------------
+# -> items[]: DeathItem
+# -> vanishing_items[]: DeathItem
+# -> xp: int
+# --------------------
+

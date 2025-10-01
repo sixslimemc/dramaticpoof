@@ -1,0 +1,31 @@
+{
+    poof: {
+        items: PoofConfig
+        = {
+            player_motion_influence: 0.2
+            force: {
+                min: 0f
+                max: 0.25
+            }
+        }
+        experience_orbs: PoofConfig << {
+            split_factor: float
+        }
+        = {
+            player_motion_influence: 0.2
+            force: {
+                min: 0f
+                max: 0.25
+            }
+            split_factor: 2f
+        }
+    }
+}
+
+PoofConfig := {
+    player_motion_influence: float
+    force: {
+        min: float
+        max: float
+    }
+}
