@@ -7,6 +7,7 @@
                 min: 0f
                 max: 0.25
             }
+            float_duration: 40
         }
         experience_orbs: PoofConfig << {
             split_factor: float
@@ -17,6 +18,7 @@
                 min: 0.1f
                 max: 0.3
             }
+            float_duration: 40
             split_factor: 2f
         }
     }
@@ -28,4 +30,5 @@ PoofConfig := {
         min: float
         max: float
     }
+    float_duration: int
 }

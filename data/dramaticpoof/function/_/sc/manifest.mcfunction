@@ -14,10 +14,11 @@ data modify storage slimecore:in manifest.expected_order set value {tick:1b}
 
 data modify storage slimecore:in manifest.dependencies append value {pack:"deathdef", url:"TODO", version:{major:1, minor:0, patch:0}}
 data modify storage slimecore:in manifest.dependencies append value {pack:"six", url:"TODO", version:{major:1, minor:0, patch:0}}
+data modify storage slimecore:in manifest.dependencies append value {pack:"delay", url:"TODO", version:{major:1, minor:0, patch:0}}
 
 data modify storage slimecore:in manifest.library set value false
 data modify storage slimecore:in manifest.abstract set value false
 
-data modify storage slimecore:in manifest.implements set value []
+data modify storage slimecore:in manifest.implements set value ["deathdef"]
 
 function slimecore:manifest

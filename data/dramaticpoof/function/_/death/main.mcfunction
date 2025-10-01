@@ -6,3 +6,14 @@
 # -> xp: int
 # --------------------
 
+execute store result storage dramaticpoof:_ v.death.random.min int 1 run data get storage dramaticpoof:_ config.poof.items.force.min 1000
+execute store result storage dramaticpoof:_ v.death.random.max int 1 run data get storage dramaticpoof:_ config.poof.items.force.max 1000
+
+execute if data storage deathdef:abstract/in death.items[0] run function dramaticpoof:_/death/items/each
+
+data modify storage delay:in delay set value {command:"function dramaticpoof:_/death/items/float_end"}
+data modify storage delay:in delay.uuids set from storage dramaticpoof:_ v.death.item_uuids
+data modify storage delay:in delay.ticks set from storage dramaticpoof:_ config.poof.items.float_duration
+function delay:uuids/delay
+
+data remove storage dramaticpoof:_ v.death
