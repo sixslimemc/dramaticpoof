@@ -3,6 +3,8 @@
 # ./each
 #--------------------
 
+tag @s remove _dramaticpoof.init
+
 data modify storage dramaticpoof:_ v.death.item_uuids append value {}
 data modify storage dramaticpoof:_ v.death.item_uuids[-1].uuid set from entity @s UUID
 tag @s add dramaticpoof.item
@@ -15,3 +17,4 @@ data modify storage dramaticpoof:_ v.death.data.Item.count set from storage dram
 function dramaticpoof:_/death/items/random_motion with storage dramaticpoof:_ v.death.random
 
 data modify entity @s {} merge from storage dramaticpoof:_ v.death.data
+
