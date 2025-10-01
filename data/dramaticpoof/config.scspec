@@ -10,7 +10,7 @@
             float_duration: 40
         }
         experience_orbs: PoofConfig << {
-            split_factor: float
+            clump_factor: float
         }
         = {
             player_motion_influence: 0.2
@@ -19,7 +19,7 @@
                 max: 0.3
             }
             float_duration: 40
-            split_factor: 2f
+            clump_factor: 0.5f
         }
     }
 }
