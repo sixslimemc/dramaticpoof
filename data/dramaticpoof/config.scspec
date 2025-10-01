@@ -14,8 +14,8 @@
         = {
             player_motion_influence: 0.2
             force: {
-                min: 0f
-                max: 0.25
+                min: 0.1f
+                max: 0.3
             }
             split_factor: 2f
         }
